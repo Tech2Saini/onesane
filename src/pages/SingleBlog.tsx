@@ -245,7 +245,7 @@ const BlogPost = () => {
                     <Avatar className="w-12 h-12 md:w-16 md:h-16 ring-2 ring-primary/50">
                       <AvatarFallback className="bg-primary text-primary-foreground text-lg">
                         {/* {post.user.name.split(' ').map(n => n[0]).join('')} */}
-                        <img src={`${import.meta.env.VITE_BACKEND_BASE_URL}${post.user.profile}`} alt="" />
+                        <img src={`${import.meta.env.VITE_BACKEND_BASE_URL}${post.user.profile}`} alt={post.user.name} />
                       </AvatarFallback>
                     </Avatar>
                     <div className="flex-1">
