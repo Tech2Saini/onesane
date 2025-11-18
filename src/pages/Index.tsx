@@ -1,6 +1,8 @@
+import { lazy, Suspense } from "react";
 import Hero from "@/components/Hero";
-import Services from "@/components/Services";
-import Testimonials from "@/components/Testimonials";
+
+const Services = lazy(() => import("@/components/Services"));
+const Testimonials = lazy(() => import("@/components/Testimonials"));
 
 
 const Index = () => {
@@ -8,8 +10,10 @@ const Index = () => {
     <div className="min-h-screen">
       <main>
         <Hero />
-        <Services />
-        <Testimonials />
+        <Suspense fallback={<div>Loading...</div>}>
+          <Services />
+          <Testimonials />
+        </Suspense>
       </main>
     </div>
   );

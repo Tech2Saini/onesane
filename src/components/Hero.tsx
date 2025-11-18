@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import AIJourneyModal from "./AIJourneyModal";
 import AIDemoModal from "./AIDemoModal";
-import heroImage from '../assets/hero-ai-network.jpg';
+import heroImage from '../assets/blog-hero.jpg';
 
 
 const Hero = () => {
@@ -18,6 +18,7 @@ const Hero = () => {
           src={heroImage}
           alt="AI Neural Network"
           className="w-full h-full object-cover opacity-30"
+          loading="lazy"
         />
         <div className="absolute inset-0 bg-gradient-hero opacity-80" />
       </div>
